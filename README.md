@@ -140,8 +140,8 @@ Access the app at http://localhost:5173
 ## 👨‍💻 Author
 
 **Vishal Harkal**
-- Website: [vishalharkal.me](https://vishalharkal.me/)
-- GitHub: [@vishalharkal15](https://github.com/vishalharkal15)
+- Website: [surajkadam.me](https://surajkadamdev.netlify.app/)
+- GitHub: [@surajkadam27](https://github.com/surajkadam27)
 
 ## 📄 License
 
